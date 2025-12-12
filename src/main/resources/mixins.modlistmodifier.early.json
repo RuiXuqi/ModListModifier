@@ -1,0 +1,13 @@
+{
+  "package": "com.example.modlistmodifier.mixins.early",
+  "required": true,
+  "refmap": "mixins.modlistmodifier.refmap.json",
+  "target": "@env(DEFAULT)",
+  "minVersion": "0.8.5",
+  "compatibilityLevel": "JAVA_8",
+  "mixins": [
+    "FMLHandshakeMessageModListMixin"
+  ],
+  "server": [],
+  "client": []
+}
